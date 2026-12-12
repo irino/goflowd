@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: BSD-2-Clause
+// Copyright 2019-2020 Hitoshi Irino <irino@sfc.wide.ad.jp>
+
 /*
 Package main is a generated package which contains definitions
 of structs which represent a YANG schema. The generated schema can be

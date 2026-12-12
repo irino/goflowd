@@ -199,3 +199,9 @@ If you want to use offline pcap file instead of online capture, you need to use 
 - SCTP is mandatory in IPFIX ([RFC7011](https://tools.ietf.org/html/rfc7011)), however go's net.Dial does not support SCTP. Hence, goflowd does not support SCTP export.
 - Every packets exported by goflowd contain Template Set.
 - Option Template has not implemented.
+
+## License
+
+goflowd is licensed under the two-clause BSD license (SPDX: `BSD-2-Clause`). See [LICENSE](LICENSE).
+The IETF modules in `yang/` (`ietf-*.yang`) keep their own notices (IETF Trust, Simplified BSD License).
+`ipfix.xml` is the IANA IPFIX registry and is not covered by this license.
